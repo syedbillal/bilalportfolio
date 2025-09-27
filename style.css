@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+
+:root {
+  --primary-color: rgb(0, 245, 188);
+}
+
+* {
+  padding: o;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  font-family: sans-serif;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+.nav-item {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.logo,
+.resume {
+  font-size: 1.5rem;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  color: var(--primary-color);
+  font-style: normal;
+}
+
+.nav-item li {
+  transition: all 0.5s;
+  cursor: pointer;
+}
+.list-icon {
+  color: var(--primary-color);
+  display: none;
+  font-size: 2rem;
+}
+
+.nav-item li:hover {
+  color: var(--primary-color);
+}
+.hero-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 80vh;
+}
+.username {
+  font-size: 7rem;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  color: white;
+}
+.greetings {
+  color: var(--primary-color);
+  font-size: 1.4rem;
+}
+.skill {
+  font-size: 1.4rem;
+  color: var(--primary-color);
+}
+.info {
+  font-size: 1.2rem;
+  color: #d3d3d3;
+  margin: 1rem auto;
+}
+.social-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.bg-icon {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  opacity: 0.3;
+  position: fixed;
+}
+
+.bg-icon1 {
+  right: 30%;
+  top: 20%;
+}
+.bg-icon2 {
+  right: 50%;
+  top: 70%;
+}
+.bg-icon3 {
+  right: 10%;
+  top: 40%;
+}
+.bg-icon4 {
+  right: 60%;
+  top: 10%;
+}
+.bg-icon5 {
+  right: 25%;
+  top: 80%;
+}
+.bg-icon6 {
+  right: 70%;
+  top: 30%;
+}
+.bg-icon7 {
+  right: 15%;
+  top: 60%;
+}
+.bg-icon8 {
+  right: 80%;
+  top: 50%;
+}
+.bg-icon9 {
+  right: 35%;
+  top: 90%;
+}
+.bg-icon10 {
+  right: 5%;
+  top: 15%;
+}
+.bg-icon11 {
+  right: 45%;
+  top: 55%;
+}
+.bg-icon12 {
+  right: 65%;
+  top: 85%;
+}
+.bg-icon13 {
+  right: 20%;
+  top: 35%;
+}
+.bg-icon14 {
+  right: 85%;
+  top: 25%;
+}
+.bg-icon15 {
+  right: 40%;
+  top: 75%;
+}
+.bg-icon16 {
+  right: 55%;
+  top: 15%;
+}
+.bg-icon17 {
+  right: 75%;
+  top: 65%;
+}
+.bg-icon18 {
+  right: 10%;
+  top: 85%;
+}
+.bg-icon19 {
+  right: 90%;
+  top: 40%;
+}
+.bg-icon20 {
+  right: 50%;
+  top: 5%;
+}
+.bg-icon21 {
+  right: 30%;
+  top: 60%;
+}
+.bg-icon22 {
+  right: 70%;
+  top: 90%;
+}
+.bg-icon23 {
+  right: 15%;
+  top: 10%;
+}
+.bg-icon24 {
+  right: 95%;
+  top: 55%;
+}
+.bg-icon25 {
+  right: 60%;
+  top: 45%;
+}
+
+.bg-icon {
+  animation: spin 4s ease-in infinite alternate;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+  50% {
+    filter: grayscale(100%);
+    transform: rotate(360deg);
+  }
+  75% {
+    filter: grayscale(0);
+    transform: rotate(180deg);
+  }
+}
+
+.about-header,
+.tech-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 2rem;
+  gap: 1rem;
+  font-family: "Black Ops One";
+}
+.tech-header {
+  justify-content: flex-start;
+}
+.tech-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  width: 80%;
+  margin: auto;
+}
+
+.tech-content li {
+  display: flex;
+  list-style: none;
+  width: 31%;
+  padding: 0.6rem;
+  border-radius: 10px;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1d1d1d;
+}
+
+.tech-content li img {
+  width: 40px;
+  height: 40px;
+}
+
+.line {
+  width: 20%;
+  height: 3px;
+  border-radius: 20px;
+  background-color: gray;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  width: 80%;
+  margin: auto;
+}
+
+.a-image {
+  width: 30%;
+  position: relative;
+}
+.a-image img {
+  object-fit: cover;
+  border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+}
+
+.a-content {
+  width: 70%;
+}
+
+.a-blob {
+  position: absolute;
+  width: 102%;
+  height: 102%;
+  background-color: rgba(0, 245, 188, 0.3);
+  border: 2px solid var(--primary-color);
+  z-index: -1;
+  border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: blob 3s linear infinite;
+}
+
+@keyframes blob {
+  from {
+    transform: translate(-50%, -50%) rotate(0);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@media (max-width: 1020) {
+  .username {
+    font-size: 5rem;
+  }
+  .info {
+    width: 70%;
+  }
+}
+
+@media (max-width: 920px) {
+  .about-content {
+    width: 95%;
+  }
+}
+
+@media (max-width: 760px) {
+  .logo,
+  .resume {
+    font-size: 1rem;
+  }
+  .nav-item {
+    font-size: 0rem;
+  }
+  .username {
+    font-size: 3rem;
+  }
+  .info {
+    width: 90%;
+  }
+  .skill,
+  .info,
+  .greetings {
+    font-size: 1rem;
+  }
+  .social-icon {
+    font-size: 1rem;
+  }
+  .a-image,
+  .a-content {
+    width: 50%;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-content {
+    flex-direction: column;
+  }
+  .a-content {
+    width: 90%;
+  }
+}
+
+@media (max-width: 550px) {
+  .nav-item {
+    display: none;
+  }
+  .list-icon {
+    display: block;
+  }
+
+  .tech-content li {
+    width: 95%;
+  }
+}
+
+@media (max-width: 500px) {
+  .username {
+    font-size: 2rem;
+  }
+}
